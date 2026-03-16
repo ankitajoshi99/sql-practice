@@ -1,0 +1,41 @@
+.gitignore — >
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment variables / secrets
+.env
+
+# Mac system files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Data files (optional depending on project)
+data/
+*.csv
+*.xlsx
+*.json
+
+# Kaggle
+kaggle.json
+
+# Build files
+build/
+dist/
+*.egg-info/
